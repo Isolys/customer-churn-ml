@@ -1,0 +1,5 @@
+customer_id,age,gender,contract_type,tenure_months,monthly_charges,total_charges,support_tickets,last_login_days,uses_mobile_app,auto_payment
+CUST-9001,24,female,month-to-month,3,89.9,269.7,4,21,0,0
+CUST-9002,47,male,two-year,38,44.5,1691.0,0,2,1,1
+CUST-9003,31,female,one-year,11,71.2,783.2,2,9,1,0
+CUST-9004,58,male,two-year,51,39.9,2034.9,1,4,1,1

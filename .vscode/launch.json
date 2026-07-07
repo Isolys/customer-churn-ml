@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Generate dataset",
+      "type": "python",
+      "request": "launch",
+      "module": "src.churn_prediction.data",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "--output",
+        "data/customer_churn.csv",
+        "--rows",
+        "3000"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train churn model",
+      "type": "python",
+      "request": "launch",
+      "module": "src.churn_prediction.train",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Predict sample customers",
+      "type": "python",
+      "request": "launch",
+      "module": "src.churn_prediction.predict",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "--input",
+        "examples/sample_customers.csv"
+      ],
+      "console": "integratedTerminal"
+    }
+  ]
+}

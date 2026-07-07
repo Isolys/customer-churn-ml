@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Generate dataset",
+      "type": "shell",
+      "command": "python -m src.churn_prediction.data --output data/customer_churn.csv --rows 3000",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Train churn model",
+      "type": "shell",
+      "command": "python -m src.churn_prediction.train",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Predict sample customers",
+      "type": "shell",
+      "command": "python -m src.churn_prediction.predict --input examples/sample_customers.csv",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
