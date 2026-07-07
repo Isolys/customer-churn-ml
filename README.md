@@ -60,24 +60,6 @@ On macOS/Linux:
 source .venv/bin/activate
 ```
 
-## Run in VS Code
-
-1. Open the `customer-churn-ml` folder in VS Code.
-2. Open a terminal: `Terminal` -> `New Terminal`.
-3. Make sure the terminal is inside the project folder.
-
-Create and activate a virtual environment on Windows:
-
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
 
 Generate data, train the model, and run predictions:
 
@@ -199,42 +181,6 @@ pip install -r requirements.txt
 ```bash
 source .venv/bin/activate
 ```
-
-## Запуск В VS Code
-
-1. Открой папку `customer-churn-ml` в VS Code.
-2. Открой терминал: `Terminal` -> `New Terminal`.
-3. Убедись, что терминал находится внутри папки проекта.
-
-Создать и активировать виртуальное окружение на Windows:
-
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-```
-
-Установить зависимости:
-
-```bash
-pip install -r requirements.txt
-```
-
-Сгенерировать данные, обучить модель и сделать предсказание:
-
-```bash
-python -m src.churn_prediction.data --output data/customer_churn.csv --rows 3000
-python -m src.churn_prediction.train
-python -m src.churn_prediction.predict --input examples/sample_customers.csv
-```
-
-Также проект можно запускать кнопкой в VS Code:
-
-1. Открой `Run and Debug`.
-2. Выбери один из запусков:
-   - `Generate dataset`
-   - `Train churn model`
-   - `Predict sample customers`
-3. Нажми зеленую кнопку запуска.
 
 ## Генерация Датасета
 
